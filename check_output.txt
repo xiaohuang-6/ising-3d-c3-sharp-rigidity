@@ -1,0 +1,20 @@
+=== [1/4] Primary zero-float exact-arithmetic verifier (isolated -I -OO) ===
+CHECK_0_CONSTANTS=PASS e_hi=876809/322560
+CHECK_1_INCIDENCE_LEMMA52=PASS delta=32 edge_nb=12 subsets=388
+CHECK_2_EDGE_CLOSURE=PASS x_ec=31/125 x_star=2/25 x_wall=2352637/1000000000 h_states=27
+CHECK_3_FINITE_ENUM=PASS configs_222=256 N_w_4=8 N_w_6=24
+CHECK_4_THEOREM1=PASS b_ec>=5/2 m_star_b25_lb=0.36983303 b_star>=4 m_star_b4_lb=0.99584936
+CHECK_5_PROP41_KP=PASS bub14=0.0000108278 phi14=0.0000000004 phi13=0.0000056870
+CHECK_6_PROP42_CHAIN=PASS c_0=12 S_stk=0.00931618 S_box=0.04929726
+CHECK_7_LEMMA51_THM2=PASS b_2=14 phi_cl=0.0001557767 g_inf_fail=0.11425782
+CHECK_8_THM3_TABLE=PASS b14_def>1/57 b16_def>1/33 b48_def>1/11 b48_sh>37/50
+CHECK_9_THM4_NONAXIAL=PASS I(1,1,0)=1/4 I(1,1,1)=7/24
+SUMMARY_JSON={"N_w_4": 8, "N_w_6": 24, "b14_def_gap_lb": "0.017734833191", "b14_shell_gap_lb": "0.140900188200", "b160_def_gap_lb": "0.115624999999", "b160_shell_gap_lb": "0.924999999999", "b16_def_gap_lb": "0.031249998137", "b16_shell_gap_lb": "0.249999970197", "b48_def_gap_lb": "0.093749999999", "b48_lat_slope": "3/4", "b48_shell_gap_lb": "0.749999999999", "prop41_b13_cdel": "1", "prop41_b14_cdel": "1/4", "thm1a_b_min": "5/2", "thm1a_beta_min": "(5/4)*log(2)", "thm1b_b_min": "4", "thm1b_beta_min": "2*log(2)", "thm2_b_min": 14, "thm2_beta_min": "7*log(2)", "thm2_g_inf_fail_b14": "0.11425782", "thm3_b_min": 14, "thm3_beta_min": "7*log(2)", "thm3_offset_c0": 12, "thm4_I_110": "1/4", "thm4_I_111": "7/24", "x_ec": "31/125", "x_star_2cyc": "2/25", "x_wall": "2352637/1000000000"}
+ALL CHECKS PASSED
+BYTE_IDENTICAL_SUMMARY=PASS
+=== [2/4] Independent cross-verifier & AST zero-float/zero-assert audit ===
+INDEPENDENT_CHECK=PASS ast_assert=0 ast_float_lit=0 ast_float_name=0
+=== [3/4] Direct Boltzmann & wall-enumeration sanity check (default flags) ===
+REPLAY_FLAGS_INVARIANT=PASS
+=== [4/4] Adversarial tamper suite ===
+TAMPER_TESTS_REJECTED=16/16
